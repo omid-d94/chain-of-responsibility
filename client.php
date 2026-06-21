@@ -1,6 +1,8 @@
 <?php
 
-use DesignPattern\ChainOfResponsibility\Discount\DiscountCode;
+namespace DesignPattern\ChainOfResponsibility;
+
+use \DesignPattern\ChainOfResponsibility\Discount\DiscountCode;
 
 $discount = new DiscountCode();
 $cart = [];
